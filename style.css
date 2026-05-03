@@ -1,0 +1,132 @@
+/* Body */
+body {
+    background: linear-gradient(to right, yellow, gold, orange, red);
+}
+
+/* Transition  */
+* {
+    transition: 0.25s ease;
+    box-sizing: border-box;
+
+}
+
+/* H1 */
+#myh1 {
+    font-size: 90px;
+    color: red;
+    text-align: center;
+}
+
+#myh1:hover {
+    scale: 1.2;
+    color: darkred;
+    text-shadow: 0 0 10px red;
+}
+
+/* Container */
+#container {
+    background: linear-gradient(to right, red, orange, gold, yellow);
+
+    display: flex;
+    flex-direction: column;
+    /* stack items vertically */
+    justify-content: center;
+    /* center vertically */
+    align-items: center;
+    /* center horizontally */
+
+    gap: 20px;
+    height: 700px;
+}
+
+/* Age Divs */
+#age1-3,
+#age4-6,
+#age7-10,
+#age11-16 {
+    background: linear-gradient(to right, yellow, gold, orange, red);
+    border: 2px solid darkred;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    width: 500px;
+    height: 150px;
+}
+
+#age1-3:hover,
+#age4-6:hover,
+#age7-10:hover,
+#age11-16:hover {
+    scale: 1.05;
+    border-color: red;
+    box-shadow: 0 0 10px red;
+}
+
+/* Age Buttons */
+#btn1,
+#btn2,
+#btn3,
+#btn4 {
+    background: linear-gradient(to right, yellow, gold, orange, red);
+    border: 2px solid darkred;
+    border-radius: 10px;
+    padding: 10px 20px;
+    text-align: center;
+    width: 200px;
+    height: 50px;
+}
+
+#btn1:hover,
+#btn2:hover,
+#btn3:hover,
+#btn4:hover {
+    scale: 1.05;
+    border-color: red;
+    box-shadow: 0 0 10px red;
+}
+
+#btn1:active,
+#btn2:active,
+#btn3:active,
+#btn4:active {
+    scale: 0.95;
+    border-color: darkred;
+    box-shadow: 0 0 5px darkred;
+}
+
+/*H1*/
+#h11,
+#h12,
+#h13,
+#h14 {
+    font-size: 30px;
+    color: red;
+}
+
+#h11:hover,
+#h12:hover,
+#h13:hover,
+#h14:hover {
+    color: darkred;
+    text-shadow: 0 0 5px red;
+}
+
+/* Mobile UI */
+@media (max-width: 600px) {
+    #myh1 {
+        font-size: 40px;
+    }
+
+    #container {
+        background: transparent;
+    }
+
+    #age1-3,
+    #age4-6,
+    #age7-10,
+    #age11-16 {
+        width: 300px;
+
+    }
+
+}

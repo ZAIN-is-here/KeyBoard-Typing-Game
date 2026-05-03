@@ -1,0 +1,108 @@
+/* Body */
+body {
+    background: linear-gradient(to right, yellow, gold, orange, red);
+}
+
+/*Transition*/
+* {
+    transition: 0.25s ease;
+    box-sizing: border-box;
+}
+
+/* Head */
+#myh1 {
+    color: red;
+    font-size: 90px;
+    text-align: center;
+}
+
+#myh1:hover {
+    color: darkred;
+    scale: 1.2;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Container */
+#container {
+    background: linear-gradient(to right, red, orange, gold, yellow);
+    height: 600px;
+    text-align: center;
+}
+
+/* Random Work */
+#random {
+    color: red;
+    font-size: 60px;
+}
+#random:hover {
+    color: darkred;
+    scale: 1.2;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Input */
+#input {
+    font-size: 30px;
+    background: transparent;
+    color: darkred;
+    border-radius: 8px;
+    border: 2px solid darkred;
+    padding: 10px;
+    margin-top: 20px;
+}
+#input:hover {
+    scale: 1.05;
+    border-color: red;
+    box-shadow: 0px 0px 10px white;
+}
+#input:active {
+    scale: 0.95;
+    border-color: darkred;
+    box-shadow: 0px 0px 5px black;
+}
+#input:focus {
+    border-color: red;
+    box-shadow: 0px 0px 15px white;
+}
+
+/* Pass or Fail */
+#passorfail {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+#passed, #failed {
+    color: red;
+    font-size: 50px;
+}
+#passed:hover, #failed:hover {
+    color: darkred;
+    scale: 1.2;
+    text-shadow: 1px 1px 3px black;
+}
+
+/* Mobile Ui */
+@media (max-width: 600px) {
+    #myh1 {
+        font-size: 30px;
+    }
+
+    #container {
+        height: 300px;
+    }
+
+    #random {
+        font-size: 30px;
+    }
+
+    #input {
+        margin-top: 30px;
+        font-size: 10px;
+    }
+
+    #passed,
+    #failed {
+        font-size: 20px;
+    }
+}
