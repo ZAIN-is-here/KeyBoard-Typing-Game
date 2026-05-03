@@ -11,4 +11,6 @@ A typing game built using HTML, CSS, and JavaScript.
 - increase Typing Speed
 
 ## Play
-Open index.html or GitHub Pages link.
+Open `index.html` or GitHub Pages link.
+
+### Made By Zain
